@@ -1,0 +1,185 @@
+.hero {
+  min-height: 620px;
+  display: grid;
+  grid-template-columns: 0.95fr 1.05fr;
+  align-items: center;
+  gap: 30px;
+  padding: 68px 0 52px;
+  border-bottom: 1px solid var(--line);
+  position: relative;
+}
+.hero-copy {
+  padding-left: 34px;
+}
+.hero .lead {
+  max-width: 520px;
+}
+.hero-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 13px;
+  margin-top: 30px;
+}
+.hero-art {
+  min-height: 500px;
+  display: grid;
+  place-items: center;
+  position: relative;
+}
+.hero-art::before {
+  content: "";
+  position: absolute;
+  width: min(520px, 90%);
+  aspect-ratio: 1;
+  border: 1px solid rgba(165, 111, 39, 0.35);
+  border-radius: 50%;
+  background: radial-gradient(
+    circle,
+    rgba(197, 152, 85, 0.09),
+    transparent 68%
+  );
+}
+.hero-art::after {
+  content: "✦  ✧  ✦";
+  position: absolute;
+  top: 9%;
+  right: 7%;
+  color: var(--gold);
+  letter-spacing: 1.6em;
+  font-size: 1.25rem;
+}
+.hero-lion {
+  position: relative;
+  width: min(590px, 100%);
+  filter: drop-shadow(0 18px 20px rgba(70, 46, 24, 0.11));
+}
+.hero-lion img {
+  mix-blend-mode: multiply;
+}
+.hero-coffee {
+  position: absolute;
+  left: 14%;
+  bottom: 9%;
+  width: 86px;
+  height: 54px;
+  border: 2px solid var(--gold);
+  border-radius: 7px 7px 40px 40px;
+  background: rgba(255, 247, 234, 0.34);
+}
+.hero-coffee::after {
+  content: "";
+  position: absolute;
+  right: -22px;
+  top: 7px;
+  width: 26px;
+  height: 26px;
+  border: 2px solid var(--gold);
+  border-left: 0;
+  border-radius: 0 50% 50% 0;
+}
+.hero-coffee::before {
+  content: "〰";
+  position: absolute;
+  top: -34px;
+  left: 26px;
+  color: var(--gold);
+  font-size: 2rem;
+  transform: rotate(90deg);
+}
+
+.feature-strip {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  border-bottom: 1px solid var(--line);
+}
+.feature {
+  padding: 21px 24px;
+  display: grid;
+  grid-template-columns: 36px 1fr;
+  gap: 13px;
+  align-items: center;
+  border-right: 1px solid var(--line);
+}
+.feature:last-child {
+  border-right: 0;
+}
+.feature-icon {
+  color: var(--gold);
+  font-size: 1.6rem;
+}
+.feature strong {
+  display: block;
+  font-size: 0.75rem;
+  letter-spacing: 0.09em;
+  text-transform: uppercase;
+}
+.feature span {
+  display: block;
+  color: var(--ink-soft);
+  font-size: 0.8rem;
+  margin-top: 4px;
+}
+
+.discovery {
+  background: var(--dark);
+  color: var(--paper);
+  padding: 42px 0 52px;
+}
+.discovery .eyebrow {
+  color: #d8b27b;
+}
+.discovery .eyebrow::before,
+.discovery .eyebrow::after {
+  background: rgba(216, 178, 123, 0.45);
+}
+.discovery-grid {
+  margin-top: 28px;
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 16px;
+}
+.discover-card {
+  min-height: 240px;
+  border: 1px solid rgba(197, 152, 85, 0.5);
+  border-radius: 14px;
+  overflow: hidden;
+  position: relative;
+  display: flex;
+  align-items: end;
+  background: #211711;
+}
+.discover-card img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  opacity: 0.62;
+  filter: sepia(0.25) saturate(0.8);
+  transition: transform 0.35s ease;
+}
+.discover-card::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(transparent 20%, rgba(19, 13, 9, 0.9));
+}
+.discover-card:hover img {
+  transform: scale(1.04);
+}
+.discover-card .content {
+  position: relative;
+  z-index: 2;
+  padding: 22px;
+}
+.discover-card h3 {
+  margin: 0 0 7px;
+  font-size: 1.45rem;
+  font-weight: 500;
+}
+.discover-card p {
+  margin: 0;
+  color: #e7d4bb;
+  line-height: 1.45;
+  font-size: 0.88rem;
+}

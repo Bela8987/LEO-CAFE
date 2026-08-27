@@ -1,0 +1,133 @@
+.coffee-section {
+  padding: 54px 0 70px;
+}
+.coffee-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+  margin-top: 34px;
+}
+.coffee-card {
+  border: 1px solid var(--line);
+  background: rgba(255, 255, 255, 0.11);
+  padding: 24px;
+  display: grid;
+  gap: 18px;
+}
+.coffee-bag-wrap {
+  min-height: 330px;
+  display: grid;
+  place-items: center;
+}
+.bag {
+  width: 190px;
+  height: 280px;
+  clip-path: polygon(10% 0, 90% 0, 96% 13%, 96% 100%, 4% 100%, 4% 13%);
+  background: var(--bag);
+  position: relative;
+  color: var(--label);
+  box-shadow: 0 20px 30px rgba(54, 35, 19, 0.14);
+  border: 1px solid rgba(46, 31, 20, 0.25);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+}
+.bag::before {
+  content: "";
+  position: absolute;
+  left: 7%;
+  right: 7%;
+  top: 30px;
+  height: 1px;
+  background: currentColor;
+  box-shadow: 0 7px 0 currentColor, 0 14px 0 currentColor;
+  opacity: 0.45;
+}
+.bag::after {
+  content: "✦";
+  position: absolute;
+  top: 72px;
+  font-size: 1.25rem;
+}
+.bag-label {
+  margin-top: 68px;
+  border: 1px solid currentColor;
+  border-radius: 50%;
+  width: 105px;
+  height: 105px;
+  display: grid;
+  place-items: center;
+  padding: 10px;
+  letter-spacing: 0.12em;
+}
+.bag-label strong {
+  display: block;
+  font-size: 1.25rem;
+}
+.bag-label span {
+  display: block;
+  font-size: 0.65rem;
+  margin-top: 7px;
+  text-transform: uppercase;
+}
+.bag.noite {
+  --bag: #201b17;
+  --label: #c99d58;
+}
+.bag.sol {
+  --bag: #a95133;
+  --label: #f0d5ab;
+}
+.bag.claro {
+  --bag: #e7d4b4;
+  --label: #8a5d28;
+}
+.coffee-card h2 {
+  margin: 0;
+  font-size: 2rem;
+  font-weight: 500;
+}
+.coffee-meta {
+  color: var(--ink-soft);
+  font-style: italic;
+}
+.tasting {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+.tasting span {
+  border: 1px solid var(--line);
+  padding: 6px 9px;
+  font: 600 0.7rem var(--sans);
+  text-transform: uppercase;
+  letter-spacing: 0.07em;
+}
+.journey {
+  margin-top: 48px;
+  padding: 36px;
+  background: var(--dark);
+  color: var(--paper);
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 14px;
+}
+.journey-step {
+  padding: 15px;
+  border-right: 1px solid rgba(197, 152, 85, 0.28);
+}
+.journey-step:last-child {
+  border-right: 0;
+}
+.journey-step strong {
+  color: #d7aa65;
+  font-size: 1.6rem;
+  display: block;
+  margin-bottom: 8px;
+}
+.journey-step span {
+  color: #e6d4bd;
+  line-height: 1.5;
+  font-size: 0.86rem;
+}

@@ -1,0 +1,66 @@
+.about-grid {
+  padding: 46px 0 28px;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 18px;
+}
+.story-card {
+  border: 1px solid var(--line);
+  padding: 26px;
+  min-height: 315px;
+  background: rgba(255, 255, 255, 0.08);
+  position: relative;
+}
+.story-card h2 {
+  font-size: 1.8rem;
+  font-weight: 500;
+  margin: 0 0 16px;
+}
+.story-card p {
+  line-height: 1.7;
+  color: var(--ink-soft);
+}
+.story-card img {
+  height: 150px;
+  width: 100%;
+  object-fit: cover;
+  margin-bottom: 18px;
+  filter: sepia(0.18) saturate(0.8);
+}
+.values {
+  display: grid;
+  gap: 12px;
+}
+.value {
+  display: grid;
+  grid-template-columns: 34px 1fr;
+  gap: 12px;
+  align-items: start;
+  padding-bottom: 11px;
+  border-bottom: 1px dotted var(--line);
+}
+.value:last-child {
+  border-bottom: 0;
+}
+.value-badge {
+  width: 31px;
+  height: 31px;
+  border: 1px solid var(--gold);
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  color: var(--gold);
+}
+.quote-band {
+  margin: 18px auto 52px;
+  padding: 24px;
+  border: 1px solid var(--line);
+  width: 100%;
+  max-width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  font-size: clamp(1.4rem, 3vw, 2.25rem);
+  font-style: italic;
+}

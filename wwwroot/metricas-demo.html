@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Métricas do projeto | Leo Café</title>
+    <meta
+      name="description"
+      content="Painel local de métricas demonstrativas do projeto Leo Café."
+    />
+    <meta name="theme-color" content="#f3e6cf" />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Métricas do projeto | Leo Café" />
+    <meta
+      property="og:description"
+      content="Painel local de métricas demonstrativas do projeto Leo Café."
+    />
+    <link rel="icon" type="image/png" href="assets/favicon.png" />
+    <link rel="stylesheet" href="css/base.css" />
+    <link rel="stylesheet" href="css/header.css" />
+    <link rel="stylesheet" href="css/metricas.css" />
+    <link rel="stylesheet" href="css/footer.css" />
+    <link rel="stylesheet" href="css/overlays.css" />
+    <link rel="stylesheet" href="css/responsive.css" />
+  </head>
+  <body>
+    <div class="site-shell">
+      <header class="site-header">
+        <div class="container header-inner">
+          <a
+            class="brand"
+            href="index.html"
+            aria-label="Leo Café - página inicial"
+          >
+            <span class="brand-mark"
+              ><img src="assets/leo-lion.png" alt="" /></span
+            ><span>LEO CAFÉ</span>
+          </a>
+          <nav class="nav" aria-label="Navegação principal">
+            <a href="index.html" class="">Home</a
+            ><a href="sobre-nos.html" class="">Sobre nós</a
+            ><a href="cafes-especiais.html" class="">Cafés</a
+            ><a href="cardapio.html" class="">Cardápio</a
+            ><a href="loja.html" class="">Loja</a>
+          </nav>
+          <div class="header-actions">
+            <button class="icon-btn" data-cart-open aria-label="Abrir carrinho">
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M6 8h13l-1.3 9H7.3L5 4H2"></path>
+                <circle cx="9" cy="20" r="1"></circle>
+                <circle cx="17" cy="20" r="1"></circle></svg
+              ><span class="cart-count">0</span>
+            </button>
+            <button class="icon-btn menu-btn" data-menu aria-label="Abrir menu">
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M4 7h16M4 12h16M4 17h16"></path>
+              </svg>
+            </button>
+          </div>
+        </div>
+      </header>
+      <main>
+        <section class="container metrics">
+          <div class="eyebrow">Área interna do projeto</div>
+          <h1 class="section-title">Métricas demonstrativas</h1>
+          <p class="lead">
+            Este painel mostra eventos registrados apenas neste navegador. Ele
+            ajuda a demonstrar a lógica de métricas durante o desenvolvimento.
+            Depois da publicação, use uma ferramenta real como Google Analytics
+            4 para consolidar visitantes, origem, dispositivos e conversões.
+          </p>
+          <h2>Contagem de eventos</h2>
+          <table class="metrics-table">
+            <thead>
+              <tr>
+                <th>Métrica</th>
+                <th>Quantidade</th>
+              </tr>
+            </thead>
+            <tbody id="metricRows"></tbody>
+          </table>
+          <h2 style="margin-top: 38px">Eventos recentes</h2>
+          <table class="metrics-table">
+            <thead>
+              <tr>
+                <th>Data</th>
+                <th>Evento</th>
+                <th>Detalhe</th>
+                <th>Página</th>
+              </tr>
+            </thead>
+            <tbody id="recentEvents"></tbody>
+          </table>
+        </section>
+      </main>
+      <footer class="footer">
+        <div class="container footer-grid">
+          <div>
+            <div class="footer-brand">
+              <span class="brand-mark"
+                ><img src="assets/leo-lion.png" alt="" /></span
+              ><span>LEO CAFÉ</span>
+            </div>
+            <p>Café com alma.<br />Feito para ficar.</p>
+          </div>
+          <div>
+            <h4>Navegação</h4>
+            <div class="footer-links">
+              <a href="index.html">Home</a><a href="sobre-nos.html">Sobre nós</a
+              ><a href="cafes-especiais.html">Cafés</a
+              ><a href="cardapio.html">Cardápio</a><a href="loja.html">Loja</a>
+            </div>
+          </div>
+          <div>
+            <h4>Redes sociais</h4>
+            <p>Acompanhe novidades, lançamentos e bastidores.</p>
+            <div class="social-row">
+              <a
+                class="social-pill"
+                data-instagram
+                data-track="social_click"
+                data-label="Instagram"
+                target="_blank"
+                rel="noopener"
+                >Instagram</a
+              ><a
+                class="social-pill"
+                data-tiktok
+                data-track="social_click"
+                data-label="TikTok"
+                target="_blank"
+                rel="noopener"
+                >TikTok</a
+              >
+            </div>
+          </div>
+          <div>
+            <h4>Telefones das unidades</h4>
+            <div class="footer-links">
+              <span>Centro: <strong>(54) 99124-6837</strong></span
+              ><span>São Pelegrino: <strong>(54) 99751-2046</strong></span
+              ><span>Petrópolis: <strong>(54) 99288-4153</strong></span
+              ><a href="cardapio.html">Ver endereços e horários →</a>
+            </div>
+          </div>
+        </div>
+        <div class="container footer-bottom">
+          © 2026 Leo Café · Projeto acadêmico · Ajuste contatos e endereços
+          reais antes da publicação.
+        </div>
+      </footer>
+    </div>
+    <aside class="cart-drawer" id="cartDrawer" aria-label="Carrinho de compras">
+      <div class="cart-header">
+        <h2>Seu carrinho</h2>
+        <button class="icon-btn" data-cart-close aria-label="Fechar carrinho">
+          ×
+        </button>
+      </div>
+      <div class="cart-items" id="cartItems"></div>
+      <div class="cart-total">
+        <span>Total</span><strong id="cartTotal">R$ 0,00</strong>
+      </div>
+      <button class="btn" data-checkout style="margin-top: 16px">
+        Finalizar pelo WhatsApp
+      </button>
+    </aside>
+    <script src="js/main.js" defer></script>
+    <script src="js/metrics.js" defer></script>
+  </body>
+</html>

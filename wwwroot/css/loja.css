@@ -1,0 +1,153 @@
+.store {
+  padding: 50px 0 70px;
+}
+.store-hero {
+  display: grid;
+  grid-template-columns: 0.9fr 1.1fr;
+  align-items: center;
+  gap: 35px;
+  padding-bottom: 34px;
+  border-bottom: 1px solid var(--line);
+}
+.store-scene {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  align-items: end;
+  gap: 10px;
+  position: relative;
+  min-height: 340px;
+}
+.store-scene .bag {
+  transform: scale(0.65);
+  transform-origin: bottom center;
+}
+.cap {
+  width: 170px;
+  height: 92px;
+  border-radius: 90px 90px 25px 25px;
+  background: #211d19;
+  position: relative;
+  box-shadow: var(--shadow);
+  margin-bottom: 48px;
+}
+.cap::before {
+  content: "";
+  position: absolute;
+  width: 115px;
+  height: 35px;
+  background: inherit;
+  bottom: -23px;
+  right: -35px;
+  border-radius: 60% 100% 30% 40%;
+  transform: rotate(8deg);
+}
+.cap::after {
+  content: "LEO CAFÉ";
+  position: absolute;
+  color: #c99d58;
+  left: 0;
+  right: 0;
+  top: 35px;
+  text-align: center;
+  font-size: 0.7rem;
+  letter-spacing: 0.12em;
+}
+.tote {
+  width: 145px;
+  height: 175px;
+  border: 1px solid #b88e57;
+  background: #e9d8b9;
+  position: relative;
+  margin-bottom: 15px;
+  box-shadow: var(--shadow);
+  display: grid;
+  place-items: center;
+  text-align: center;
+  color: #8c622d;
+  font-size: 0.78rem;
+  letter-spacing: 0.1em;
+}
+.tote::before,
+.tote::after {
+  content: "";
+  position: absolute;
+  top: -52px;
+  width: 34px;
+  height: 65px;
+  border: 4px solid #c5a575;
+  border-bottom: 0;
+  border-radius: 20px 20px 0 0;
+}
+.tote::before {
+  left: 25px;
+}
+.tote::after {
+  right: 25px;
+}
+.product-section-title {
+  margin: 42px 0 22px;
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  justify-content: center;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+}
+.product-section-title::before,
+.product-section-title::after {
+  content: "";
+  height: 1px;
+  width: 130px;
+  background: var(--line);
+}
+.products {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 18px;
+}
+.product {
+  border: 1px solid var(--line);
+  padding: 20px;
+  min-height: 410px;
+  display: flex;
+  flex-direction: column;
+  background: rgba(255, 255, 255, 0.1);
+}
+.product-visual {
+  min-height: 240px;
+  display: grid;
+  place-items: center;
+}
+.product .bag {
+  transform: scale(0.72);
+}
+.product .cap {
+  transform: scale(0.82);
+  margin: 0;
+}
+.product .tote {
+  transform: scale(0.82);
+  margin: 0;
+}
+.product h3 {
+  margin: 8px 0 6px;
+  font-weight: 500;
+  font-size: 1.2rem;
+}
+.product p {
+  color: var(--ink-soft);
+  font-size: 0.88rem;
+  line-height: 1.5;
+  margin: 0 0 12px;
+  flex: 1;
+}
+.product-bottom {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+.price {
+  font-weight: 700;
+  color: var(--terracotta);
+}

@@ -1,0 +1,574 @@
+@{ Layout = null; }
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Loja Leo Café | Cafés, bonés e ecobags</title>
+    <meta
+      name="description"
+      content="Compre cafés especiais Leo Café, bonés e ecobags personalizadas. Monte o carrinho e finalize o pedido pelo WhatsApp."
+    />
+    <meta name="theme-color" content="#f3e6cf" />
+    <meta property="og:type" content="website" />
+    <meta
+      property="og:title"
+      content="Loja Leo Café | Cafés, bonés e ecobags"
+    />
+    <meta
+      property="og:description"
+      content="Compre cafés especiais Leo Café, bonés e ecobags personalizadas. Monte o carrinho e finalize o pedido pelo WhatsApp."
+    />
+    <link rel="icon" type="image/png" href="/assets/favicon.png" />
+    <link rel="stylesheet" href="/css/base.css" />
+    <link rel="stylesheet" href="/css/header.css" />
+    <link rel="stylesheet" href="/css/loja.css" />
+    <link rel="stylesheet" href="/css/footer.css" />
+    <link rel="stylesheet" href="/css/overlays.css" />
+    <link rel="stylesheet" href="/css/responsive.css" />
+
+    <style>
+      /* ===== IMAGENS REAIS DA LOJA ===== */
+      .product-visual {
+        min-height: 260px !important;
+        display: flex !important;
+        align-items: center !important;
+        justify-content: center !important;
+        background: transparent !important;
+        overflow: hidden !important;
+      }
+
+      .product-img {
+        display: block !important;
+        width: auto !important;
+        max-width: 88% !important;
+        height: 220px !important;
+        object-fit: contain !important;
+        background: transparent !important;
+        box-shadow: none !important;
+      }
+
+      .product-img.cafe {
+        height: 245px !important;
+        max-width: 82% !important;
+      }
+
+      /* ===== HERO DA LOJA: composição editorial ===== */
+      .store-hero {
+        display: grid !important;
+        grid-template-columns: minmax(0, 0.88fr) minmax(520px, 1.12fr) !important;
+        gap: clamp(42px, 6vw, 90px) !important;
+        align-items: center !important;
+        padding: 72px 0 64px !important;
+      }
+
+      .store-hero > div:first-child {
+        max-width: 560px;
+        position: relative;
+        z-index: 2;
+      }
+
+      .store-hero .section-title {
+        max-width: 520px;
+      }
+
+      .store-hero .lead {
+        max-width: 520px;
+      }
+
+      .hero-product-showcase {
+        position: relative;
+        width: 100%;
+        min-height: 390px;
+        border: 1px solid rgba(151, 105, 53, 0.32);
+        background:
+          radial-gradient(circle at 50% 45%, rgba(197, 151, 91, 0.11), transparent 43%),
+          rgba(255, 250, 240, 0.18) !important;
+        overflow: hidden;
+        isolation: isolate;
+      }
+
+      .hero-product-showcase::before,
+      .hero-product-showcase::after {
+        content: "";
+        position: absolute;
+        pointer-events: none;
+        z-index: 0;
+      }
+
+      .hero-product-showcase::before {
+        width: 270px;
+        height: 270px;
+        border: 1px solid rgba(151, 105, 53, 0.22);
+        border-radius: 50%;
+        left: 50%;
+        top: 46%;
+        transform: translate(-50%, -50%);
+      }
+
+      .hero-product-showcase::after {
+        left: 28px;
+        right: 28px;
+        bottom: 34px;
+        height: 1px;
+        background: rgba(151, 105, 53, 0.25);
+      }
+
+      .hero-kicker {
+        position: absolute;
+        left: 28px;
+        top: 24px;
+        z-index: 4;
+        font-size: 0.68rem;
+        letter-spacing: 0.19em;
+        text-transform: uppercase;
+        color: var(--ink-soft);
+      }
+
+      .hero-star {
+        position: absolute;
+        right: 31px;
+        top: 21px;
+        z-index: 4;
+        font-size: 1rem;
+        color: var(--gold);
+      }
+
+      .hero-product {
+        position: absolute;
+        display: block;
+        width: auto;
+        object-fit: contain;
+        background: transparent !important;
+        box-shadow: none !important;
+        z-index: 2;
+        filter: drop-shadow(0 18px 16px rgba(68, 42, 20, 0.12));
+      }
+
+      .hero-product.hero-coffee {
+        height: 315px;
+        left: 50%;
+        top: 34px;
+        transform: translateX(-50%);
+        z-index: 3;
+      }
+
+      .hero-product.hero-cap {
+        height: 145px;
+        left: 28px;
+        bottom: 18px;
+        z-index: 4;
+        transform: rotate(-4deg);
+      }
+
+      .hero-product.hero-tote {
+        height: 235px;
+        right: 27px;
+        bottom: 28px;
+        z-index: 2;
+        transform: rotate(1deg);
+        opacity: 0.98;
+      }
+
+      .hero-caption {
+        position: absolute;
+        right: 29px;
+        bottom: 12px;
+        z-index: 4;
+        font-size: 0.62rem;
+        letter-spacing: 0.14em;
+        text-transform: uppercase;
+        color: var(--ink-soft);
+      }
+
+
+      @@media (max-width: 900px) {
+        .store-hero {
+          grid-template-columns: 1fr !important;
+          gap: 34px !important;
+          padding: 52px 0 46px !important;
+        }
+
+        .store-hero > div:first-child {
+          max-width: 650px;
+        }
+
+        .hero-product-showcase {
+          min-height: 360px;
+          max-width: 720px;
+        }
+
+        .hero-product.hero-coffee {
+          height: 285px;
+        }
+
+        .hero-product.hero-cap {
+          height: 130px;
+        }
+
+        .hero-product.hero-tote {
+          height: 215px;
+        }
+      }
+
+      @@media (max-width: 760px) {
+        .product-visual { min-height: 220px !important; }
+        .product-img { height: 190px !important; }
+        .product-img.cafe { height: 215px !important; }
+
+        .store-hero {
+          padding: 38px 0 34px !important;
+          gap: 26px !important;
+        }
+
+        .hero-product-showcase {
+          min-height: 300px;
+        }
+
+        .hero-product-showcase::before {
+          width: 205px;
+          height: 205px;
+        }
+
+        .hero-kicker {
+          left: 18px;
+          top: 17px;
+          font-size: 0.58rem;
+        }
+
+        .hero-star {
+          right: 18px;
+          top: 14px;
+        }
+
+        .hero-product.hero-coffee {
+          height: 230px;
+          top: 36px;
+        }
+
+        .hero-product.hero-cap {
+          height: 100px;
+          left: 13px;
+          bottom: 18px;
+        }
+
+        .hero-product.hero-tote {
+          height: 165px;
+          right: 12px;
+          bottom: 27px;
+        }
+
+        .hero-caption {
+          display: none;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <div class="site-shell">
+      <header class="site-header">
+        <div class="container header-inner">
+          <a
+            class="brand"
+            href="/"
+            aria-label="Leo Café - página inicial"
+          >
+            <span class="brand-mark"
+              ><img src="/assets/leo-lion.png" alt="" /></span
+            ><span>LEO CAFÉ</span>
+          </a>
+          <nav class="nav" aria-label="Navegação principal">
+            <a href="/" class="">Home</a
+            ><a href="/Sobre" class="">Sobre nós</a
+            ><a href="/Cafes" class="">Cafés</a
+            ><a href="/Cardapio" class="">Cardápio</a
+            ><a href="/Loja" class="active">Loja</a>
+          </nav>
+          <div class="header-actions">
+            <button class="icon-btn" data-cart-open aria-label="Abrir carrinho">
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M6 8h13l-1.3 9H7.3L5 4H2"></path>
+                <circle cx="9" cy="20" r="1"></circle>
+                <circle cx="17" cy="20" r="1"></circle></svg
+              ><span class="cart-count">0</span>
+            </button>
+            <button class="icon-btn menu-btn" data-menu aria-label="Abrir menu">
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M4 7h16M4 12h16M4 17h16"></path>
+              </svg>
+            </button>
+          </div>
+        </div>
+      </header>
+      <main>
+        <section class="container store">
+          <div class="store-hero">
+            <div>
+              <div class="eyebrow">Nossa loja</div>
+              <h1 class="section-title">Leve o Leo Café<br />para casa.</h1>
+              <p class="lead">
+                Cafés especiais, bonés e ecobags com a identidade da marca. A
+                loja foi pensada para transformar a visita ao café em uma
+                experiência que continua depois da xícara.
+              </p>
+            </div>
+            <div class="hero-product-showcase" aria-label="Produtos Leo Café em destaque">
+              <span class="hero-kicker">Café • acessórios • presentes</span>
+              <span class="hero-star" aria-hidden="true">✦</span>
+
+              <img
+                class="hero-product hero-coffee"
+                src="/assets/cafe-sol.png"
+                alt="Embalagem Café Sol Leo Café"
+              />
+              <img
+                class="hero-product hero-cap"
+                src="/assets/bone-leo-preto.png"
+                alt="Boné preto Leo Café"
+              />
+              <img
+                class="hero-product hero-tote"
+                src="/assets/ecobag-leo.png"
+                alt="Ecobag Leo Café"
+              />
+
+              <span class="hero-caption">Seleção Leo Café</span>
+            </div>
+          </div>
+          <div class="product-section-title">Cafés especiais</div>
+          <div class="products">
+            <article class="product">
+              <div class="product-visual">
+                <img class="product-img cafe" src="/assets/cafe-noite.png" alt="Embalagem do Café Noite Leo Café 250g" />
+              </div>
+              <h3>Café Noite · 250g</h3>
+              <p>Perfil intenso com notas de chocolate, caramelo e amêndoas.</p>
+              <div class="product-bottom">
+                <span class="price">R$ 120,99</span>
+                <button class="btn small" data-product data-id="cafe-noite" data-name="Café Noite 250g" data-price="120.99">Adicionar</button>
+              </div>
+            </article>
+
+            <article class="product">
+              <div class="product-visual">
+                <img class="product-img cafe" src="/assets/cafe-sol.png" alt="Embalagem do Café Sol Leo Café 250g" />
+              </div>
+              <h3>Café Sol · 250g</h3>
+              <p>Equilibrado, com notas de caramelo, frutas amarelas e mel.</p>
+              <div class="product-bottom">
+                <span class="price">R$ 110,90</span>
+                <button class="btn small" data-product data-id="cafe-sol" data-name="Café Sol 250g" data-price="110.90">Adicionar</button>
+              </div>
+            </article>
+
+            <article class="product">
+              <div class="product-visual">
+                <img class="product-img cafe" src="/assets/cafe-claro.png" alt="Embalagem do Café Claro Leo Café 250g" />
+              </div>
+              <h3>Café Claro · 250g</h3>
+              <p>Mais aromático, com notas florais, cítricas e frutas vermelhas.</p>
+              <div class="product-bottom">
+                <span class="price">R$ 104,50</span>
+                <button class="btn small" data-product data-id="cafe-claro" data-name="Café Claro 250g" data-price="104.50">Adicionar</button>
+              </div>
+            </article>
+          </div>
+          <div class="product-section-title">Acessórios</div>
+          <div class="products">
+            <article class="product">
+              <div class="product-visual">
+                <img class="product-img" src="/assets/bone-leo-preto.png" alt="Boné preto Leo Café com escrita Leo Café" />
+              </div>
+              <h3>Boné Leo Café · Preto</h3>
+              <p>Boné preto com bordado dourado Leo Café.</p>
+              <div class="product-bottom">
+                <span class="price">R$ 69,90</span>
+                <button class="btn small" data-product data-id="bone-leo-preto" data-name="Boné Leo Café Preto" data-price="69.90">Adicionar</button>
+              </div>
+            </article>
+
+            <article class="product">
+              <div class="product-visual">
+                <img class="product-img" src="/assets/bone-leo-caqui.png" alt="Boné caqui Leo Café com escrita Leo Café" />
+              </div>
+              <h3>Boné Leo Café · Caqui</h3>
+              <p>Boné caqui com bordado Leo Café em tom marrom.</p>
+              <div class="product-bottom">
+                <span class="price">R$ 69,90</span>
+                <button class="btn small" data-product data-id="bone-leo-caqui" data-name="Boné Leo Café Caqui" data-price="69.90">Adicionar</button>
+              </div>
+            </article>
+
+            <article class="product">
+              <div class="product-visual">
+                <img class="product-img" src="/assets/bone-logo-preto.png" alt="Boné preto Leo Café com logo do leão" />
+              </div>
+              <h3>Boné Logo · Preto</h3>
+              <p>Boné preto com o símbolo do leão bordado ao centro.</p>
+              <div class="product-bottom">
+                <span class="price">R$ 69,90</span>
+                <button class="btn small" data-product data-id="bone-logo-preto" data-name="Boné Logo Leo Café Preto" data-price="69.90">Adicionar</button>
+              </div>
+            </article>
+
+            <article class="product">
+              <div class="product-visual">
+                <img class="product-img" src="/assets/bone-logo-caqui.png" alt="Boné caqui Leo Café com logo do leão" />
+              </div>
+              <h3>Boné Logo · Caqui</h3>
+              <p>Boné caqui com o símbolo do leão bordado ao centro.</p>
+              <div class="product-bottom">
+                <span class="price">R$ 69,90</span>
+                <button class="btn small" data-product data-id="bone-logo-caqui" data-name="Boné Logo Leo Café Caqui" data-price="69.90">Adicionar</button>
+              </div>
+            </article>
+
+            <article class="product">
+              <div class="product-visual">
+                <img class="product-img" src="/assets/ecobag-leo.png" alt="Ecobag Leo Café com escrita Leo Café" />
+              </div>
+              <h3>Ecobag Leo Café</h3>
+              <p>Ecobag em algodão natural com a escrita Leo Café centralizada.</p>
+              <div class="product-bottom">
+                <span class="price">R$ 50,00</span>
+                <button class="btn small" data-product data-id="ecobag-leo" data-name="Ecobag Leo Café" data-price="50.00">Adicionar</button>
+              </div>
+            </article>
+
+            <article class="product">
+              <div class="product-visual">
+                <img class="product-img" src="/assets/ecobag-frase.png" alt="Ecobag Leo Café com frase" />
+              </div>
+              <h3>Ecobag Frase</h3>
+              <p>Algodão natural com a frase exclusiva da identidade do Leo Café.</p>
+              <div class="product-bottom">
+                <span class="price">R$ 50,00</span>
+                <button class="btn small" data-product data-id="ecobag-frase" data-name="Ecobag Frase Leo Café" data-price="50.00">Adicionar</button>
+              </div>
+            </article>
+
+            <article class="product">
+              <div class="product-visual">
+                <img class="product-img" src="/assets/ecobag-logo.png" alt="Ecobag Leo Café com logo do leão" />
+              </div>
+              <h3>Ecobag Logo</h3>
+              <p>Ecobag em algodão natural com o símbolo do leão centralizado.</p>
+              <div class="product-bottom">
+                <span class="price">R$ 50,00</span>
+                <button class="btn small" data-product data-id="ecobag-logo" data-name="Ecobag Logo Leo Café" data-price="50.00">Adicionar</button>
+              </div>
+            </article>
+          </div>
+        </section>
+      </main>
+      <footer class="footer">
+        <div class="container footer-grid">
+          <div>
+            <div class="footer-brand">
+              <span class="brand-mark"
+                ><img src="/assets/leo-lion.png" alt="" /></span
+              ><span>LEO CAFÉ</span>
+            </div>
+            <p>Café com alma.<br />Feito para ficar.</p>
+          </div>
+          <div>
+            <h4>Navegação</h4>
+            <div class="footer-links">
+              <a href="/">Home</a><a href="/Sobre">Sobre nós</a
+              ><a href="/Cafes">Cafés</a
+              ><a href="/Cardapio">Cardápio</a><a href="/Loja">Loja</a>
+            </div>
+          </div>
+          <div>
+            <h4>Redes sociais</h4>
+            <p>Acompanhe novidades, lançamentos e bastidores.</p>
+            <div class="social-row">
+              <a
+                class="social-pill"
+                data-instagram
+                data-track="social_click"
+                data-label="Instagram"
+                target="_blank"
+                rel="noopener"
+                >Instagram</a
+              ><a
+                class="social-pill"
+                data-tiktok
+                data-track="social_click"
+                data-label="TikTok"
+                target="_blank"
+                rel="noopener"
+                >TikTok</a
+              >
+            </div>
+          </div>
+          <div>
+            <h4>Telefones das unidades</h4>
+            <div class="footer-links">
+              <span>Centro: <strong>(54) 99124-6837</strong></span
+              ><span>São Pelegrino: <strong>(54) 99751-2046</strong></span
+              ><span>Petrópolis: <strong>(54) 99288-4153</strong></span
+              ><a href="/Cardapio">Ver endereços e horários →</a>
+            </div>
+          </div>
+        </div>
+        <div class="container footer-bottom">
+          © 2026 Leo Café · Projeto acadêmico · Ajuste contatos e endereços
+          reais antes da publicação.
+        </div>
+      </footer>
+    </div>
+    <aside class="cart-drawer" id="cartDrawer" aria-label="Carrinho de compras">
+      <div class="cart-header">
+        <h2>Seu carrinho</h2>
+        <button class="icon-btn" data-cart-close aria-label="Fechar carrinho">
+          ×
+        </button>
+      </div>
+      <div class="cart-items" id="cartItems"></div>
+      <div class="cart-total">
+        <span>Total</span><strong id="cartTotal">R$ 0,00</strong>
+      </div>
+      <button class="btn" data-checkout style="margin-top: 16px">
+        Finalizar pelo WhatsApp
+      </button>
+    </aside>
+
+    <script>
+      /* Sincroniza o carrinho salvo com os preços atuais dos botões da loja */
+      (() => {
+        try {
+          const currentPrices = {};
+
+          document.querySelectorAll("[data-product]").forEach((button) => {
+            const price = Number(button.dataset.price);
+            if (button.dataset.id && Number.isFinite(price)) {
+              currentPrices[button.dataset.id] = price;
+            }
+          });
+
+          const savedCart = JSON.parse(localStorage.getItem("leo_cart") || "[]");
+          let changed = false;
+
+          savedCart.forEach((item) => {
+            if (
+              Object.prototype.hasOwnProperty.call(currentPrices, item.id) &&
+              item.price !== currentPrices[item.id]
+            ) {
+              item.price = currentPrices[item.id];
+              changed = true;
+            }
+          });
+
+          if (changed) {
+            localStorage.setItem("leo_cart", JSON.stringify(savedCart));
+          }
+        } catch (error) {
+          console.warn("Não foi possível sincronizar os preços do carrinho.", error);
+        }
+      })();
+    </script>
+
+    <script src="/js/main.js" defer></script>
+  </body>
+</html>

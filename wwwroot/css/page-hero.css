@@ -1,0 +1,36 @@
+.page-hero {
+  padding: 62px 0 48px;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 48px;
+  align-items: center;
+  border-bottom: 1px solid var(--line);
+}
+.page-hero .art-frame {
+  border: 1px solid var(--line);
+  min-height: 360px;
+  display: grid;
+  place-items: center;
+  position: relative;
+  overflow: hidden;
+}
+.page-hero .art-frame::before {
+  content: "✦";
+  position: absolute;
+  left: 8%;
+  top: 12%;
+  color: var(--gold);
+  font-size: 2rem;
+}
+.page-hero .art-frame::after {
+  content: "✧";
+  position: absolute;
+  right: 8%;
+  bottom: 10%;
+  color: var(--gold);
+  font-size: 1.6rem;
+}
+.page-hero .art-frame img {
+  max-height: 340px;
+  mix-blend-mode: multiply;
+}

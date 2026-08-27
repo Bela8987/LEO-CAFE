@@ -1,0 +1,17 @@
+.metrics {
+  padding: 60px 0;
+}
+.metrics-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 24px;
+}
+.metrics-table th,
+.metrics-table td {
+  border: 1px solid var(--line);
+  padding: 12px;
+  text-align: left;
+}
+.metrics-table th {
+  background: rgba(165, 111, 39, 0.08);
+}

@@ -1,0 +1,195 @@
+/* =========================
+   UNIDADES
+========================= */
+
+.units {
+  padding: 48px 0 72px;
+}
+
+.unit-list {
+  margin-top: 30px;
+  border: 1px solid var(--line);
+}
+
+/* Cada unidade */
+.unit {
+  display: grid;
+  grid-template-columns: 380px 1fr;
+  gap: 34px;
+  padding: 18px;
+  border-bottom: 1px solid var(--line);
+  align-items: center;
+}
+
+.unit:last-child {
+  border-bottom: 0;
+}
+
+/* =========================
+   IMAGENS DAS UNIDADES
+========================= */
+
+.unit img {
+  width: 100%;
+  height: 255px;
+
+  display: block;
+
+  object-fit: cover;
+  object-position: center;
+
+  filter: sepia(0.12) saturate(0.85);
+
+  border: none;
+}
+
+/*
+  Ajuste individual do enquadramento.
+  Isso NÃO muda o tamanho das imagens.
+  Apenas escolhe qual parte da foto aparece.
+*/
+
+/* Centro */
+.unit:nth-child(1) img {
+  object-position: center 48%;
+}
+
+/* São Pelegrino */
+.unit:nth-child(2) img {
+  object-position: center 55%;
+}
+
+/* Petrópolis */
+.unit:nth-child(3) img {
+  object-position: center 62%;
+}
+
+/* =========================
+   TEXTOS DAS UNIDADES
+========================= */
+
+.unit h2 {
+  margin: 0 0 6px;
+  font-size: 1.7rem;
+  font-weight: 500;
+}
+
+.unit .place {
+  color: var(--terracotta);
+  font-style: italic;
+  margin-bottom: 14px;
+}
+
+.unit .lead {
+  margin: 0;
+  line-height: 1.65;
+  max-width: 650px;
+}
+
+.unit .hours {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+
+  color: var(--ink-soft);
+
+  font-size: 0.9rem;
+
+  margin: 16px 0;
+}
+
+/* =========================
+   CARDÁPIOS EM PDF
+========================= */
+
+.menu-downloads {
+  margin-top: 44px;
+
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+
+  gap: 20px;
+}
+
+.pdf-card {
+  border: 1px solid var(--line);
+
+  padding: 28px;
+
+  text-align: center;
+
+  background: rgba(255, 255, 255, 0.1);
+}
+
+.pdf-card .botanical {
+  font-size: 2.1rem;
+  color: var(--gold);
+
+  margin: 13px 0;
+}
+
+.pdf-card h3 {
+  font-size: 1.55rem;
+
+  margin: 8px 0;
+
+  font-weight: 500;
+}
+
+/* =========================
+   RESPONSIVO
+========================= */
+
+@media (max-width: 1000px) {
+
+  .unit {
+    grid-template-columns: 320px 1fr;
+    gap: 26px;
+  }
+
+  .unit img {
+    height: 230px;
+  }
+}
+
+@media (max-width: 800px) {
+
+  .units {
+    padding: 38px 0 55px;
+  }
+
+  .unit {
+    grid-template-columns: 1fr;
+    gap: 22px;
+    padding: 16px;
+  }
+
+  .unit img {
+    width: 100%;
+    height: 300px;
+  }
+
+  .menu-downloads {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 520px) {
+
+  .unit img {
+    height: 230px;
+  }
+
+  .unit h2 {
+    font-size: 1.45rem;
+  }
+
+  .unit .hours {
+    gap: 8px;
+    font-size: 0.85rem;
+  }
+
+  .pdf-card {
+    padding: 22px 18px;
+  }
+}

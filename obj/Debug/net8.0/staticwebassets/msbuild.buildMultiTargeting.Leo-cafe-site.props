@@ -1,0 +1,3 @@
+﻿<Project>
+  <Import Project="..\build\Leo-cafe-site.props" />
+</Project>

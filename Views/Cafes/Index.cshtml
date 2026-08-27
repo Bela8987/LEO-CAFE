@@ -1,0 +1,296 @@
+@{ Layout = null; }
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Cafés especiais Leo Café | Noite, Sol e Claro</title>
+    <meta
+      name="description"
+      content="Conheça os cafés especiais Noite, Sol e Claro do Leo Café, com perfis intensos, equilibrados e aromáticos."
+    />
+    <meta name="theme-color" content="#f3e6cf" />
+    <meta property="og:type" content="website" />
+    <meta
+      property="og:title"
+      content="Cafés especiais Leo Café | Noite, Sol e Claro"
+    />
+    <meta
+      property="og:description"
+      content="Conheça os cafés especiais Noite, Sol e Claro do Leo Café, com perfis intensos, equilibrados e aromáticos."
+    />
+    <link rel="icon" type="image/png" href="/assets/favicon.png" />
+    <link rel="stylesheet" href="/css/base.css" />
+    <link rel="stylesheet" href="/css/header.css" />
+    <link rel="stylesheet" href="/css/page-hero.css" />
+    <link rel="stylesheet" href="/css/cafes.css" />
+    <link rel="stylesheet" href="/css/footer.css" />
+    <link rel="stylesheet" href="/css/overlays.css" />
+    <link rel="stylesheet" href="/css/responsive.css" />
+    <style>
+      .coffee-bag-wrap {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+      }
+
+      .coffee-bag-img {
+        display: block;
+        width: min(100%, 300px);
+        height: 420px;
+        object-fit: contain;
+        margin: 0 auto;
+      }
+
+      @@media (max-width: 700px) {
+        .coffee-bag-img {
+          width: min(100%, 260px);
+          height: auto;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <div class="site-shell">
+      <header class="site-header">
+        <div class="container header-inner">
+          <a
+            class="brand"
+            href="/"
+            aria-label="Leo Café - página inicial"
+          >
+            <span class="brand-mark"
+              ><img src="/assets/leo-lion.png" alt="" /></span
+            ><span>LEO CAFÉ</span>
+          </a>
+          <nav class="nav" aria-label="Navegação principal">
+            <a href="/" class="">Home</a
+            ><a href="/Sobre" class="">Sobre nós</a
+            ><a href="/Cafes" class="active">Cafés</a
+            ><a href="/Cardapio" class="">Cardápio</a
+            ><a href="/Loja" class="">Loja</a>
+          </nav>
+          <div class="header-actions">
+            <button class="icon-btn" data-cart-open aria-label="Abrir carrinho">
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M6 8h13l-1.3 9H7.3L5 4H2"></path>
+                <circle cx="9" cy="20" r="1"></circle>
+                <circle cx="17" cy="20" r="1"></circle></svg
+              ><span class="cart-count">0</span>
+            </button>
+            <button class="icon-btn menu-btn" data-menu aria-label="Abrir menu">
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M4 7h16M4 12h16M4 17h16"></path>
+              </svg>
+            </button>
+          </div>
+        </div>
+      </header>
+      <main>
+        <section class="container page-hero">
+          <div>
+            <div class="eyebrow">Do grão à xícara</div>
+            <h1 class="section-title">Cafés especiais<br />Leo Café</h1>
+            <p class="lead">
+              Três perfis, três momentos. As embalagens seguem a paleta da
+              marca: preto, terracota e creme, mantendo a linguagem vintage e
+              celestial do Leo Café.
+            </p>
+          </div>
+          <div class="art-frame">
+            <img
+              src="/assets/leo-lion.png"
+              alt="Ilustração do leão dourado da marca Leo Café"
+            />
+          </div>
+        </section>
+        <section class="container coffee-section">
+          <div class="eyebrow center">Nossos cafés</div>
+          <div class="coffee-grid">
+            <article class="coffee-card">
+              <div class="coffee-bag-wrap">
+                <img
+                  src="/assets/cafe-noite.png"
+                  alt="Embalagem do Café Noite Leo Café"
+                  class="coffee-bag-img"
+                />
+              </div>
+              <div>
+                <h2>Noite</h2>
+                <div class="coffee-meta">Perfil intenso</div>
+                <p class="lead">
+                  Um café de presença marcante, pensado para quem prefere uma
+                  xícara encorpada e profunda.
+                </p>
+                <div class="tasting">
+                  <span>Chocolate</span><span>Caramelo</span
+                  ><span>Amêndoas</span>
+                </div>
+              </div>
+              <a
+                class="btn small"
+                href="/Loja"
+                data-track="cta_click"
+                data-label="Café Noite - Loja"
+                >Comprar na loja</a
+              >
+            </article>
+            <article class="coffee-card">
+              <div class="coffee-bag-wrap">
+                <img
+                  src="/assets/cafe-sol.png"
+                  alt="Embalagem do Café Sol Leo Café"
+                  class="coffee-bag-img"
+                />
+              </div>
+              <div>
+                <h2>Sol</h2>
+                <div class="coffee-meta">Perfil equilibrado</div>
+                <p class="lead">
+                  Aveludado e acolhedor, com doçura suave e uma acidez delicada
+                  para acompanhar qualquer hora do dia.
+                </p>
+                <div class="tasting">
+                  <span>Caramelo</span><span>Frutas amarelas</span
+                  ><span>Mel</span>
+                </div>
+              </div>
+              <a
+                class="btn small"
+                href="/Loja"
+                data-track="cta_click"
+                data-label="Café Sol - Loja"
+                >Comprar na loja</a
+              >
+            </article>
+            <article class="coffee-card">
+              <div class="coffee-bag-wrap">
+                <img
+                  src="/assets/cafe-claro.png"
+                  alt="Embalagem do Café Claro Leo Café"
+                  class="coffee-bag-img"
+                />
+              </div>
+              <div>
+                <h2>Claro</h2>
+                <div class="coffee-meta">Perfil aromático</div>
+                <p class="lead">
+                  Mais leve e vibrante, feito para destacar aromas e notas
+                  delicadas em uma xícara limpa e fresca.
+                </p>
+                <div class="tasting">
+                  <span>Floral</span><span>Cítrico</span
+                  ><span>Frutas vermelhas</span>
+                </div>
+              </div>
+              <a
+                class="btn small"
+                href="/Loja"
+                data-track="cta_click"
+                data-label="Café Claro - Loja"
+                >Comprar na loja</a
+              >
+            </article>
+          </div>
+          <div class="journey">
+            <div class="journey-step">
+              <strong>01</strong
+              ><span>Selecionamos um perfil de grão para cada proposta.</span>
+            </div>
+            <div class="journey-step">
+              <strong>02</strong
+              ><span
+                >A torra busca equilíbrio entre aroma, doçura e corpo.</span
+              >
+            </div>
+            <div class="journey-step">
+              <strong>03</strong
+              ><span
+                >Cada embalagem ajuda o cliente a reconhecer o perfil
+                rapidamente.</span
+              >
+            </div>
+            <div class="journey-step">
+              <strong>04</strong
+              ><span
+                >Na loja, o café pode ser comprado para preparar em casa.</span
+              >
+            </div>
+          </div>
+        </section>
+      </main>
+      <footer class="footer">
+        <div class="container footer-grid">
+          <div>
+            <div class="footer-brand">
+              <span class="brand-mark"
+                ><img src="/assets/leo-lion.png" alt="" /></span
+              ><span>LEO CAFÉ</span>
+            </div>
+            <p>Café com alma.<br />Feito para ficar.</p>
+          </div>
+          <div>
+            <h4>Navegação</h4>
+            <div class="footer-links">
+              <a href="/">Home</a><a href="/Sobre">Sobre nós</a
+              ><a href="/Cafes">Cafés</a
+              ><a href="/Cardapio">Cardápio</a><a href="/Loja">Loja</a>
+            </div>
+          </div>
+          <div>
+            <h4>Redes sociais</h4>
+            <p>Acompanhe novidades, lançamentos e bastidores.</p>
+            <div class="social-row">
+              <a
+                class="social-pill"
+                data-instagram
+                data-track="social_click"
+                data-label="Instagram"
+                target="_blank"
+                rel="noopener"
+                >Instagram</a
+              ><a
+                class="social-pill"
+                data-tiktok
+                data-track="social_click"
+                data-label="TikTok"
+                target="_blank"
+                rel="noopener"
+                >TikTok</a
+              >
+            </div>
+          </div>
+          <div>
+            <h4>Telefones das unidades</h4>
+            <div class="footer-links">
+              <span>Centro: <strong>(54) 99124-6837</strong></span
+              ><span>São Pelegrino: <strong>(54) 99751-2046</strong></span
+              ><span>Petrópolis: <strong>(54) 99288-4153</strong></span
+              ><a href="/Cardapio">Ver endereços e horários →</a>
+            </div>
+          </div>
+        </div>
+        <div class="container footer-bottom">
+          © 2026 Leo Café · Projeto acadêmico · Ajuste contatos e endereços
+          reais antes da publicação.
+        </div>
+      </footer>
+    </div>
+    <aside class="cart-drawer" id="cartDrawer" aria-label="Carrinho de compras">
+      <div class="cart-header">
+        <h2>Seu carrinho</h2>
+        <button class="icon-btn" data-cart-close aria-label="Fechar carrinho">
+          ×
+        </button>
+      </div>
+      <div class="cart-items" id="cartItems"></div>
+      <div class="cart-total">
+        <span>Total</span><strong id="cartTotal">R$ 0,00</strong>
+      </div>
+      <button class="btn" data-checkout style="margin-top: 16px">
+        Finalizar pelo WhatsApp
+      </button>
+    </aside>
+    <script src="/js/main.js" defer></script>
+  </body>
+</html>

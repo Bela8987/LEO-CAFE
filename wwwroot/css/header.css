@@ -1,0 +1,110 @@
+.site-header {
+  position: sticky;
+  top: 0;
+  z-index: 30;
+  background: rgba(243, 230, 207, 0.92);
+  backdrop-filter: blur(12px);
+  border-bottom: 1px solid rgba(121, 80, 37, 0.16);
+}
+.header-inner {
+  min-height: 84px;
+  display: grid;
+  grid-template-columns: auto 1fr auto;
+  align-items: center;
+  gap: 28px;
+}
+.brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  letter-spacing: 0.08em;
+  font-weight: 700;
+  font-size: 1.15rem;
+}
+.brand-mark {
+  width: 54px;
+  height: 54px;
+  border: 1px solid var(--gold);
+  border-radius: 50%;
+  overflow: hidden;
+  display: grid;
+  place-items: center;
+  background: rgba(255, 255, 255, 0.18);
+  position: relative;
+}
+.brand-mark::after {
+  content: "✦";
+  position: absolute;
+  right: 4px;
+  bottom: 2px;
+  color: var(--gold);
+  font-size: 0.72rem;
+}
+.brand-mark img {
+  width: 92%;
+  height: 92%;
+  object-fit: contain;
+  mix-blend-mode: multiply;
+}
+.nav {
+  justify-self: center;
+  display: flex;
+  align-items: center;
+  gap: 34px;
+  font-size: 0.9rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+.nav a {
+  padding: 31px 0 27px;
+  border-bottom: 1px solid transparent;
+}
+.nav a:hover,
+.nav a.active {
+  color: var(--gold);
+  border-bottom-color: var(--gold);
+}
+.header-actions {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+}
+.icon-btn {
+  width: 42px;
+  height: 42px;
+  border: 1px solid transparent;
+  background: transparent;
+  color: var(--ink);
+  display: inline-grid;
+  place-items: center;
+  border-radius: 50%;
+  position: relative;
+}
+.icon-btn:hover {
+  border-color: var(--line);
+  background: rgba(255, 255, 255, 0.16);
+}
+.icon-btn svg {
+  width: 21px;
+  height: 21px;
+  stroke: currentColor;
+  fill: none;
+  stroke-width: 1.5;
+}
+.cart-count {
+  position: absolute;
+  right: 1px;
+  top: 1px;
+  min-width: 17px;
+  height: 17px;
+  padding: 0 4px;
+  border-radius: 999px;
+  display: grid;
+  place-items: center;
+  background: var(--dark);
+  color: var(--paper);
+  font: 700 10px var(--sans);
+}
+.menu-btn {
+  display: none;
+}
