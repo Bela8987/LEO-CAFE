@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("Leo-cafe-site")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+a72ef88bf95b8ae5dfb88f8a31140e2254a40bd3")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+92d89c2e302a7feb48463667e839a4ab2cf991cf")]
 [assembly: System.Reflection.AssemblyProductAttribute("Leo-cafe-site")]
 [assembly: System.Reflection.AssemblyTitleAttribute("Leo-cafe-site")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
