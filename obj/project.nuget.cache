@@ -1,8 +1,8 @@
 {
   "version": 2,
-  "dgSpecHash": "Frkyhu1yVTY=",
+  "dgSpecHash": "rOLyclK/Aws=",
   "success": true,
-  "projectFilePath": "C:\\Users\\486068624\\Downloads\\Leo-cafe-site-unificado\\Leo-cafe-site-unificado\\Leo-cafe-site.csproj",
+  "projectFilePath": "C:\\Users\\486068624\\Documents\\Leo-cafe-site-unificado\\Leo-cafe-site.csproj",
   "expectedPackageFiles": [
     "C:\\Users\\486068624\\.nuget\\packages\\azure.core\\1.25.0\\azure.core.1.25.0.nupkg.sha512",
     "C:\\Users\\486068624\\.nuget\\packages\\azure.identity\\1.7.0\\azure.identity.1.7.0.nupkg.sha512",

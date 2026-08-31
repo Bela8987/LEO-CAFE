@@ -4432,11 +4432,11 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "C:\\Users\\486068624\\Downloads\\Leo-cafe-site-unificado\\Leo-cafe-site-unificado\\Leo-cafe-site.csproj",
+      "projectUniqueName": "C:\\Users\\486068624\\Documents\\Leo-cafe-site-unificado\\Leo-cafe-site.csproj",
       "projectName": "Leo-cafe-site",
-      "projectPath": "C:\\Users\\486068624\\Downloads\\Leo-cafe-site-unificado\\Leo-cafe-site-unificado\\Leo-cafe-site.csproj",
+      "projectPath": "C:\\Users\\486068624\\Documents\\Leo-cafe-site-unificado\\Leo-cafe-site.csproj",
       "packagesPath": "C:\\Users\\486068624\\.nuget\\packages\\",
-      "outputPath": "C:\\Users\\486068624\\Downloads\\Leo-cafe-site-unificado\\Leo-cafe-site-unificado\\obj\\",
+      "outputPath": "C:\\Users\\486068624\\Documents\\Leo-cafe-site-unificado\\obj\\",
       "projectStyle": "PackageReference",
       "configFilePaths": [
         "C:\\Users\\486068624\\AppData\\Roaming\\NuGet\\NuGet.Config"
